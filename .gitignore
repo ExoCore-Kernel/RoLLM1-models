@@ -1,0 +1,6 @@
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
